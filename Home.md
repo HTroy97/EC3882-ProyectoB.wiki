@@ -1,2 +1,3 @@
 # Wiki para EC3882-ProyectoB: Saltómetro!
 
+Para el segundo proyecto de EC3882 el objetivo es implementar un filtro digital en la tarjeta de procesamiento de datos DemoQE, con la finalidad de evitar que las señales con frecuencia mayor a la de corte del filtro causen "aliasing" y la señal recibida sea más "limpia". El resultado de este filtroes aprovechado esto para realizar una aplicación que utilice los datos recibidos por un sensor acelerómetro, que en este caso es utilizado para medir los saltos realizados por el usuario de la aplicación.
