@@ -6,4 +6,4 @@
 
 ## 3. Osciloscopio adaptado para visualización de datos
 
-## 4. Saltómetrp
+## 4. Saltómetro
